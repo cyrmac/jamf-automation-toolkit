@@ -1,0 +1,27 @@
+title = "jamfkit"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Placeholders, sample serials, and test tokens. Not credentials."
+paths = [
+  '''(^|/)\.env\.example$''',
+  '''(^|/)\.secrets\.baseline$''',
+]
+regexes = [
+  '''example\.jamfcloud\.com''',
+  '''example\.service-now\.com''',
+  '''example-client-id''',
+  '''example-client-secret''',
+  '''example-api-user''',
+  '''example-password''',
+  '''example-webhook-secret''',
+  '''example-snow-user''',
+  '''example-snow-password''',
+  '''__SET_AT_DEPLOY_TIME__''',
+  '''client-secret''',
+  '''test-access-token''',
+  '''SAMPLESERIAL''',
+  '''dev-secret''',
+]

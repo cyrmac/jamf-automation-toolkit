@@ -1,0 +1,13 @@
+{
+  "Type": "com.apple.configuration.management.status-subscriptions",
+  "Identifier": "com.github.cyrmac.ddm.softwareupdate.status",
+  "ServerToken": "1",
+  "Payload": {
+    "StatusItems": [
+      {"Name": "softwareupdate.pending-version"},
+      {"Name": "softwareupdate.install-state"},
+      {"Name": "softwareupdate.install-reason"},
+      {"Name": "softwareupdate.failure-reason"}
+    ]
+  }
+}

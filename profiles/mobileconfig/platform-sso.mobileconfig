@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>Platform SSO (template)</string>
+	<key>PayloadIdentifier</key>
+	<string>com.github.cyrmac.profiles.platformsso</string>
+	<key>PayloadOrganization</key>
+	<string>Personal toolkit</string>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>55555555-5555-4555-8555-555555555555</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>PayloadDescription</key>
+	<string>Template for the Extensible Single Sign-On payload with Platform SSO. AuthenticationMethod must match the identity provider. Password is the simpler starting point. UserSecureEnclaveKey is the stronger method once the IdP supports it. Do not deploy until the registration tokens for your tenant are filled in from that IdP.</string>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Extensible SSO</string>
+			<key>PayloadIdentifier</key>
+			<string>com.github.cyrmac.profiles.platformsso.sso</string>
+			<key>PayloadType</key>
+			<string>com.apple.extensiblesso</string>
+			<key>PayloadUUID</key>
+			<string>66666666-6666-4666-8666-666666666666</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>ExtensionIdentifier</key>
+			<string>com.microsoft.CompanyPortalMac.ssoextension</string>
+			<key>TeamIdentifier</key>
+			<string>UBF8T346G9</string>
+			<key>Type</key>
+			<string>Redirect</string>
+			<key>AuthenticationMethod</key>
+			<string>Password</string>
+			<key>ScreenLockedBehavior</key>
+			<string>DoNotHandle</string>
+			<key>URLs</key>
+			<array>
+				<string>https://login.microsoftonline.com</string>
+				<string>https://login.microsoft.com</string>
+				<string>https://sts.windows.net</string>
+			</array>
+			<key>PlatformSSO</key>
+			<dict>
+				<key>AccountDisplayName</key>
+				<string>Organization</string>
+				<key>AuthenticationMethod</key>
+				<string>Password</string>
+				<key>EnableAuthorization</key>
+				<true/>
+				<key>EnableCreateUserAtLogin</key>
+				<true/>
+				<key>NewUserAuthorizationMode</key>
+				<string>Standard</string>
+				<key>UseSharedDeviceKeys</key>
+				<true/>
+				<key>UserAuthorizationMode</key>
+				<string>Standard</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

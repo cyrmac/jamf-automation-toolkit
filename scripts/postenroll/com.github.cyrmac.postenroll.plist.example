@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>require_filevault</key>
+	<true/>
+	<key>require_enrollment</key>
+	<false/>
+	<key>install_rosetta</key>
+	<true/>
+	<key>use_dialog</key>
+	<true/>
+	<key>dialog_title</key>
+	<string>Mac configuration</string>
+	<key>jamf_recon</key>
+	<true/>
+	<key>jamf_policy_event</key>
+	<string></string>
+	<key>intune_checkin</key>
+	<true/>
+	<key>intune_launchd_label</key>
+	<string>com.microsoft.intuneMDMAgent</string>
+	<key>mde_health_check</key>
+	<true/>
+	<key>enable_network_time</key>
+	<true/>
+	<key>mdm_renew</key>
+	<true/>
+	<key>minimum_os</key>
+	<string></string>
+	<key>log_path</key>
+	<string>/var/log/com.github.cyrmac.postenroll.log</string>
+</dict>
+</plist>

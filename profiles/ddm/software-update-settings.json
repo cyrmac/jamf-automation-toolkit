@@ -1,0 +1,23 @@
+{
+  "Type": "com.apple.configuration.softwareupdate.settings",
+  "Identifier": "com.github.cyrmac.ddm.softwareupdate.settings",
+  "ServerToken": "1",
+  "Payload": {
+    "Notifications": true,
+    "AllowStandardUserOSUpdates": true,
+    "AutomaticActions": {
+      "Download": "AlwaysOn",
+      "InstallOSUpdates": "AlwaysOn",
+      "InstallSecurityUpdate": "AlwaysOn"
+    },
+    "Deferrals": {
+      "MajorPeriodInDays": 7,
+      "MinorPeriodInDays": 3,
+      "SystemPeriodInDays": 1
+    },
+    "RapidSecurityResponse": {
+      "Enable": true,
+      "EnableRollback": true
+    }
+  }
+}
