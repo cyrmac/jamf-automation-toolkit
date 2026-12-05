@@ -1,0 +1,11 @@
+{
+  "Type": "com.apple.activation.simple",
+  "Identifier": "com.github.cyrmac.ddm.softwareupdate.activation",
+  "ServerToken": "1",
+  "Payload": {
+    "StandardConfigurations": [
+      "com.github.cyrmac.ddm.softwareupdate.enforcement",
+      "com.github.cyrmac.ddm.softwareupdate.settings"
+    ]
+  }
+}

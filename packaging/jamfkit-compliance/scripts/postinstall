@@ -1,0 +1,14 @@
+#!/bin/bash
+# Runs on the target Mac after the payload is in place.
+
+set -euo pipefail
+
+target="/usr/local/jamfkit-compliance/filevault-compliance.sh"
+if [[ ! -f "${target}" ]]; then
+  echo "payload missing: ${target}" >&2
+  exit 1
+fi
+
+chmod 755 "${target}"
+echo "jamfkit compliance tools installed"
+exit 0

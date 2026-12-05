@@ -1,0 +1,31 @@
+{
+  "webhook": {
+    "eventTimestamp": 1700000000000,
+    "id": 1,
+    "name": "Computer added",
+    "webhookEvent": "ComputerAdded"
+  },
+  "event": {
+    "alternateMacAddress": "",
+    "building": "",
+    "department": "",
+    "deviceName": "sample-macbook",
+    "emailAddress": "sample.user@example.com",
+    "ipAddress": "",
+    "jssID": 101,
+    "macAddress": "",
+    "model": "MacBook Air",
+    "osBuild": "24C101",
+    "osVersion": "15.2",
+    "phone": "",
+    "position": "",
+    "realName": "Sample User",
+    "reportedIpAddress": "",
+    "room": "",
+    "serialNumber": "SAMPLESERIAL01",
+    "udid": "AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE",
+    "userDirectoryID": "",
+    "username": "sample.user",
+    "managementId": "11111111-2222-3333-4444-555555555555"
+  }
+}

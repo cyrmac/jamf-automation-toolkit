@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jamfkit"
+version = "0.1.0"
+description = "jamf-automation-toolkit: personal macOS and Jamf Pro lab toolkit."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Cyril Golé" }]
+keywords = ["jamf", "macos", "mdm", "automation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = [
+  "httpx>=0.27,<1",
+  "fastapi>=0.115",
+  "uvicorn>=0.32",
+]
+
+[project.optional-dependencies]
+aws = ["mangum>=0.19"]
+dev = [
+  "pytest>=8.3",
+  "pytest-cov>=6",
+  "respx>=0.22",
+  "ruff>=0.11",
+  "yamllint>=1.35",
+  "detect-secrets>=1.5",
+  "pre-commit>=4",
+]
+
+[project.scripts]
+jamfkit = "jamfkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+jamfkit = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = [
+  "--strict-markers",
+  "--cov=jamfkit",
+  "--cov-report=term-missing",
+  "--cov-fail-under=85",
+]
+filterwarnings = [
+  "ignore:Using `httpx` with `starlette.testclient` is deprecated",
+]
+
+[tool.coverage.run]
+source = ["jamfkit"]
+omit = ["*/jamfkit/webhook/lambda_handler.py"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+exclude_lines = [
+  "pragma: no cover",
+  "if __name__ == .__main__.:",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"

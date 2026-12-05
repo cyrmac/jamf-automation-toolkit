@@ -1,0 +1,30 @@
+{
+  "osVersionRequirements": [
+    {
+      "requiredMinimumOSVersion": "15.6",
+      "requiredInstallationDate": "2027-03-31T17:00:00Z",
+      "targetedOSVersionsRule": "default",
+      "aboutUpdateURL": "https://support.apple.com/en-us/HT201222"
+    }
+  ],
+  "userExperience": {
+    "allowUserQuitDeferrals": true,
+    "allowedDeferrals": 10,
+    "approachingWindowTime": 72
+  },
+  "userInterface": {
+    "simpleMode": false,
+    "showDeferralCount": true,
+    "fallbackLanguage": "en",
+    "updateElements": [
+      {
+        "_language": "en",
+        "actionButtonText": "Update",
+        "mainContentHeader": "A macOS update is required",
+        "mainContentNote": "Security updates are installed after the deadline.",
+        "mainContentText": "Update this Mac before the deadline.",
+        "subHeader": "Software update"
+      }
+    ]
+  }
+}

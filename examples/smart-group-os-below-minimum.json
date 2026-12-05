@@ -1,0 +1,11 @@
+{
+  "name": "macOS below minimum",
+  "criteria": [
+    {
+      "name": "Operating System Version",
+      "search_type": "less than",
+      "value": "15.6",
+      "and_or": "and"
+    }
+  ]
+}

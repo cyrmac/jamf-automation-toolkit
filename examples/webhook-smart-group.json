@@ -1,0 +1,18 @@
+{
+  "webhook": {
+    "eventTimestamp": 1700000000000,
+    "id": 12,
+    "name": "Non-compliant Macs",
+    "webhookEvent": "SmartGroupComputerMembershipChange"
+  },
+  "event": {
+    "computer": true,
+    "groupAddedDevices": [],
+    "groupAddedDevicesIds": [101, 102],
+    "groupRemovedDevices": [],
+    "groupRemovedDevicesIds": [],
+    "jssid": 7,
+    "name": "FileVault disabled",
+    "smartGroup": true
+  }
+}

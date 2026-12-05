@@ -1,0 +1,4 @@
+Device name,Serial number,OS version,Compliance
+sample-macbook,SAMPLESERIAL01,15.2,Compliant
+sample-mini,SAMPLESERIAL02,14.7.1,Noncompliant
+sample-only-intune,SAMPLESERIAL03,15.1,Compliant

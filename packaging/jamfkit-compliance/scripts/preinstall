@@ -1,0 +1,11 @@
+#!/bin/bash
+# Runs on the target Mac before the payload is written.
+
+set -euo pipefail
+
+if [[ "$(uname -s)" != "Darwin" ]]; then
+  echo "jamfkit-compliance installs on macOS only" >&2
+  exit 1
+fi
+
+exit 0
